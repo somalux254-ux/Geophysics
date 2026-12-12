@@ -1,0 +1,27 @@
+# Geophysics
+
+Personal folder archive.
+
+- [Geophysics/Achievements, History and Challenged in Geophysics_.pdf](Geophysics/Achievements%2C%20History%20and%20Challenged%20in%20Geophysics_.pdf)
+- [Geophysics/Applied Geophysics for Geologists and Engineers_.pdf](Geophysics/Applied%20Geophysics%20for%20Geologists%20and%20Engineers_.pdf)
+- [Geophysics/Applied Geophysics_.pdf](Geophysics/Applied%20Geophysics_.pdf)
+- [Geophysics/Basic Geophysics_.pdf](Geophysics/Basic%20Geophysics_.pdf)
+- [Geophysics/Computational Geophysics_.pdf](Geophysics/Computational%20Geophysics_.pdf)
+- [Geophysics/Evolution of the Earth.pdf](Geophysics/Evolution%20of%20the%20Earth.pdf)
+- [Geophysics/Field Geophysics_.pdf](Geophysics/Field%20Geophysics_.pdf)
+- [Geophysics/Fractals in Geophysics_.pdf](Geophysics/Fractals%20in%20Geophysics_.pdf)
+- [Geophysics/Fundamentals of Geophysics_.pdf](Geophysics/Fundamentals%20of%20Geophysics_.pdf)
+- [Geophysics/Geodesy.pdf](Geophysics/Geodesy.pdf)
+- [Geophysics/Introduction to Geophysical Fluid Dynamics.pdf](Geophysics/Introduction%20to%20Geophysical%20Fluid%20Dynamics.pdf)
+- [Geophysics/Inverse Problems_.pdf](Geophysics/Inverse%20Problems_.pdf)
+- [Geophysics/Looking into the Earth_.pdf](Geophysics/Looking%20into%20the%20Earth_.pdf)
+- [Geophysics/Mantle Dynamics_.pdf](Geophysics/Mantle%20Dynamics_.pdf)
+- [Geophysics/Mineral Physics_.pdf](Geophysics/Mineral%20Physics_.pdf)
+- [Geophysics/Near Surface Applied Geophysics_.pdf](Geophysics/Near%20Surface%20Applied%20Geophysics_.pdf)
+- [Geophysics/Nuclear Geophysics_.pdf](Geophysics/Nuclear%20Geophysics_.pdf)
+- [Geophysics/Numerical Methods for Fluid Dynamics_.pdf](Geophysics/Numerical%20Methods%20for%20Fluid%20Dynamics_.pdf)
+- [Geophysics/Planets and Moons.pdf](Geophysics/Planets%20and%20Moons.pdf)
+- [Geophysics/Potential Theory in Applied Geophysics_.pdf](Geophysics/Potential%20Theory%20in%20Applied%20Geophysics_.pdf)
+- [Geophysics/Principles of Applied Geophysics_.pdf](Geophysics/Principles%20of%20Applied%20Geophysics_.pdf)
+- [Geophysics/Solved Problems in Geophysics_.pdf](Geophysics/Solved%20Problems%20in%20Geophysics_.pdf)
+- [Geophysics/The Field Guide to Geophysics and Archaeology_.pdf](Geophysics/The%20Field%20Guide%20to%20Geophysics%20and%20Archaeology_.pdf)
